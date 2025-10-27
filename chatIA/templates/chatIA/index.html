@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FastVLM Demo</title>
+<link rel="stylesheet" href="{% static 'chatIA/style.css' %}">
+<script defer src="{% static 'chatIA/script.js' %}"></script>
+</head>
+<body>
+<div class="app">
+    <div class="header">
+        <h1>FastVLM</h1>
+        <div class="mode-toggle">
+            <button id="continuous" class="active">Continuous</button>
+            <button id="single">Single</button>
+        </div>
+    </div>
+
+    <div class="image-container" id="imageArea">
+        <span>🖼️ Image area</span>
+    </div>
+
+    <div class="upload-section">
+        <input type="file" id="mediaInput" accept="image/*,video/*">
+    </div>
+
+    <div class="prompt-section">
+        <div class="prompt">PROMPT</div>
+        <input type="text" id="promptInput" placeholder="Write your question..." />
+
+        <button id="sendBtn">Ask</button>
+
+        <div class="prompt" style="margin-top:15px;">RESPONSE</div>
+        <div class="response" id="responseText">The answer will appear here.</div>
+    </div>
+</div>
+</body>
+</html>
